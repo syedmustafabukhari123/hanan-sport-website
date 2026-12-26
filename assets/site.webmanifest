@@ -1,0 +1,29 @@
+{
+  "name": "Hanan Sport",
+  "short_name": "Hanan Sport",
+  "description": "Premium custom sportswear manufacturer & exporter \u2014 Sialkot, Pakistan. Play. Perform. Achieve.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "sports",
+    "shopping",
+    "business"
+  ]
+}
