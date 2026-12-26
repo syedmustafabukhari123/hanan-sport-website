@@ -1115,6 +1115,36 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
 .foot-legal .sep{color:#9a9a9a}
 .foot-top{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid rgba(245,179,1,.4);border-radius:999px;font-weight:700;color:#fff;background:rgba(245,179,1,.08);transition:border-color .16s,color .16s}
 .foot-top:hover{border-color:var(--gold);color:var(--gold2)}
+.foot-pay{border-top:1px solid rgba(245,179,1,.22);position:relative;z-index:2}
+.foot-pay-in{display:flex;align-items:center;justify-content:space-between;gap:18px 36px;padding-top:26px;padding-bottom:30px;flex-wrap:wrap}
+.foot-pay-copy{flex:1 1 260px;min-width:0}
+.foot-pay-copy .foot-h{margin-bottom:9px}
+.foot-pay-note{display:flex;align-items:center;gap:8px;color:#d8d8d8;font-size:13.5px;font-weight:600;line-height:1.5}
+.foot-pay-note svg{flex:none;color:var(--gold2)}
+.foot-pay-note small{display:block;color:#bdbdbd;font-weight:550;font-size:12.5px}
+.pay-badges{list-style:none;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end;flex:1 1 auto}
+.pay-badge{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:42px;min-width:76px;padding:0 14px;border-radius:9px;background:#fff;border:1px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.35);white-space:nowrap}
+.pay-visa{font-style:italic;font-weight:900;font-size:19px;letter-spacing:.04em;color:#1a1f71;line-height:1}
+.pay-visa i{font-style:italic;color:#f5b301}
+.pay-mc{display:inline-flex;align-items:center;gap:7px;font-weight:750;font-size:12.5px;color:#231f20;letter-spacing:-.01em}
+.pay-mc .mc-circles{display:inline-flex;align-items:center}
+.pay-mc .mc-circles span{width:21px;height:21px;border-radius:50%}
+.pay-mc .mc-circles span:first-child{background:#eb001b}
+.pay-mc .mc-circles span:last-child{background:#f79e1b;margin-left:-9px;mix-blend-mode:multiply}
+.pay-paypal{font-style:italic;font-weight:900;font-size:16.5px;letter-spacing:-.02em;line-height:1}
+.pay-paypal .pp1{color:#003087}.pay-paypal .pp2{color:#009cde}
+.pay-wu{flex-direction:column;gap:3px;background:#ffdd00;border-color:#ffdd00;color:#000;font-weight:900;font-size:11.5px;letter-spacing:.05em;line-height:1;text-transform:uppercase;padding:0 13px}
+.pay-wu small{font-size:8.5px;font-weight:800;letter-spacing:.34em}
+.pay-bank{display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:12.5px;color:#1c1c1c;letter-spacing:.01em}
+.pay-bank svg{flex:none;color:#8a6400}
+@media (max-width:760px){
+  .foot-pay-in{flex-direction:column;align-items:center;text-align:center;gap:16px;padding-top:24px;padding-bottom:28px}
+  .foot-pay-copy{flex:none}
+  .foot-pay-copy .foot-h{justify-content:center}
+  .foot-pay-note{justify-content:center;text-align:left}
+  .pay-badges{justify-content:center;flex:none;max-width:420px}
+  .pay-badge{height:40px;min-width:70px;padding:0 12px}
+}
 .foot-slash{position:absolute;right:36%;bottom:-58px;width:240px;height:76px;background:linear-gradient(90deg,#b97f00,var(--gold2));transform:rotate(-24deg);opacity:.75;z-index:1;pointer-events:none}
 .foot-slash2{position:absolute;right:calc(36% + 116px);bottom:-66px;width:150px;height:66px;background:#1b1b1b;transform:rotate(-24deg);z-index:1;pointer-events:none}
 /* Privacy / Terms views */
@@ -3234,6 +3264,21 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
         <li><a href="#" aria-label="Hanan Sport on Facebook — page link coming soon" aria-disabled="true" title="Hanan Sport on Facebook"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg></span><span>Hanan Sport<small>Facebook</small></span><span class="arr">→</span></a></li>
         <li><a href="https://www.instagram.com/hsport820" target="_blank" rel="noopener" aria-label="Hanan Sport on Instagram, @hsport820"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span><span>@hsport820<small>Instagram</small></span><span class="arr">→</span></a></li>
         <li><a href="https://www.tiktok.com/@hanan.sport5" target="_blank" rel="noopener" aria-label="Hanan Sport on TikTok, @hanan.sport5"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.5-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.7-1.2 2.7-3V3h3.1Z"/></svg></span><span>@hanan.sport5<small>TikTok</small></span><span class="arr">→</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-pay">
+    <div class="wrap foot-pay-in">
+      <div class="foot-pay-copy">
+        <h3 class="foot-h">We Accept</h3>
+        <p class="foot-pay-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="9.5" rx="2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><circle cx="12" cy="15.2" r="1.4" fill="currentColor" stroke="none"/></svg><span>Secure ordering — via WhatsApp<small>Payment terms are confirmed with your quote before production.</small></span></p>
+      </div>
+      <ul class="pay-badges" aria-label="Accepted payment methods">
+        <li class="pay-badge" aria-label="Visa"><span class="pay-visa" aria-hidden="true">VIS<i>A</i></span></li>
+        <li class="pay-badge" aria-label="Mastercard"><span class="pay-mc" aria-hidden="true"><span class="mc-circles"><span></span><span></span></span>Mastercard</span></li>
+        <li class="pay-badge" aria-label="PayPal"><span class="pay-paypal" aria-hidden="true"><span class="pp1">Pay</span><span class="pp2">Pal</span></span></li>
+        <li class="pay-badge pay-wu" aria-label="Western Union"><span aria-hidden="true">Western</span><small aria-hidden="true">Union</small></li>
+        <li class="pay-badge" aria-label="Bank Transfer"><span class="pay-bank" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 10v7M9.7 10v7M14.3 10v7M19 10v7"/><path d="M3.5 20h17M4 17h16"/></svg>Bank Transfer</span></li>
       </ul>
     </div>
   </div>
