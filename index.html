@@ -1009,14 +1009,6 @@ section{position:relative}
 /* ---------- FOOTER ---------- */
 footer{background:radial-gradient(circle at 88% -4%,rgba(245,179,1,.20),transparent 42%),radial-gradient(circle at 4% 108%,rgba(245,179,1,.10),transparent 40%),repeating-linear-gradient(135deg,rgba(245,179,1,.028) 0 1px,transparent 1px 14px),linear-gradient(180deg,#221a0c 0%,#17130a 34%,#100d08 68%,#0d0d0d 100%);border-top:1px solid rgba(245,179,1,.55);position:relative;overflow:hidden;box-shadow:0 -18px 44px rgba(0,0,0,.55)}
 footer::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#8a6400,var(--gold) 24%,var(--gold2) 50%,var(--gold) 76%,#8a6400);box-shadow:0 3px 20px rgba(245,179,1,.5);z-index:2}
-.foot-cta{display:flex;align-items:center;justify-content:space-between;gap:28px;width:calc(100% - 2*var(--pad));max-width:calc(var(--max) - 2*var(--pad));margin-top:clamp(30px,3.6vw,46px);padding:clamp(28px,3.4vw,42px) clamp(22px,3.4vw,44px);background:linear-gradient(120deg,rgba(245,179,1,.17),rgba(245,179,1,.05) 55%,rgba(255,198,26,.11)),linear-gradient(180deg,#261d0d,#171207);border:1px solid rgba(245,179,1,.48);border-radius:22px;box-shadow:0 20px 46px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,233,168,.2);position:relative;overflow:hidden}
-.foot-cta::after{content:"";position:absolute;right:-46px;top:-70px;width:190px;height:280px;background:linear-gradient(180deg,rgba(255,198,26,.20),rgba(245,179,1,.02));transform:rotate(24deg);pointer-events:none}
-.foot-cta>*{position:relative;z-index:1}
-.foot-cta h2{font-size:clamp(26px,2.9vw,40px);line-height:1.1;text-transform:uppercase}
-.foot-cta h2 .gold{color:var(--gold)}
-.foot-cta p{margin-top:10px;color:#dcdcdc;font-size:15.5px;line-height:1.6;max-width:560px}
-.foot-cta-btns{display:flex;flex-wrap:wrap;gap:12px;flex:none}
-.foot-cta-btns .btn{min-height:52px;padding-left:34px;padding-right:34px}
 .foot-grid{display:grid;grid-template-columns:1.28fr .66fr 1.42fr 1.02fr 1.18fr;grid-template-areas:"brand quick cats contact stay";gap:clamp(28px,3vw,48px);padding-top:clamp(38px,4.4vw,56px);padding-bottom:46px}
 .f-brand{grid-area:brand}.f-quick{grid-area:quick}.f-cats{grid-area:cats}.f-contact{grid-area:contact}.f-stay{grid-area:stay}
 .foot-h{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px;white-space:nowrap}
@@ -1297,7 +1289,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   .why-grid{grid-template-columns:1fr 1.15fr}
   .partner{grid-column:1/-1;clip-path:polygon(0 16%,100% 0,100% 100%,0 100%);padding:64px var(--pad) 42px}
   .foot-grid{grid-template-columns:repeat(4,1fr);grid-template-areas:"brand brand contact contact" "quick cats cats stay";gap:38px 34px}
-  .foot-cta{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:900px){
   nav.main{display:none}
@@ -1370,9 +1361,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   .partner h2{font-size:clamp(27px,7.4vw,33px)}
   .partner p{font-size:16px}
   .partner .btn{width:100%;min-height:50px;margin-top:24px}
-  .foot-cta{gap:22px}
-  .foot-cta-btns{width:100%}
-  .foot-cta-btns .btn{flex:1 1 150px}
   .foot-grid{grid-template-columns:1fr;grid-template-areas:"brand" "quick" "cats" "contact" "stay";gap:36px;padding-bottom:40px}
   .foot-h{margin-bottom:14px}
   .foot-note{max-width:none}
@@ -3060,15 +3048,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
 </main>
 
 <footer>
-  <div class="wrap foot-cta">
-    <div>
-      <h2>Share Your Design — <span class="gold">Any Colour, Any Design</span></h2>
-      <p>Custom sportswear with your logo, name and number, made in Sialkot and shipped worldwide. Tell us about your team to get started.</p>
-    </div>
-    <div class="foot-cta-btns">
-      <a class="btn" href="https://wa.me/923135399253?text=Hello%20Hanan%20Sport%2C%20I%20want%20to%20inquire%20about%20custom%20sportswear." target="_blank" rel="noopener">Message on WhatsApp <span class="arr">→</span></a>
-    </div>
-  </div>
   <div class="wrap foot-grid">
     <div class="f-brand">
       <a class="logo foot-logo" href="#home" aria-label="Hanan Sport home">
