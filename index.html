@@ -46,7 +46,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
-<link rel="preload" as="image" href="assets/logo-h.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/logo-hs.webp" fetchpriority="high">
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
 <script type="application/ld+json">
@@ -674,7 +674,7 @@
 <script type="application/ld+json" id="dynamicSchema">{}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600;1,700;1,800;1,900&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --black:#050505; --panel:#101010; --panel2:#161616; --line:#2b2b2b; --line-gold:rgba(245,179,1,.45);
@@ -716,12 +716,12 @@ header.scrolled .topbar{height:0;opacity:0;border-bottom-color:transparent}
 .topbar nav svg{color:var(--gold)}
 .hbar{display:flex;align-items:center;gap:30px;height:76px;transition:height .28s}
 header.scrolled .hbar{height:64px}
-.logo{display:flex;align-items:center;gap:11px;flex:none;min-height:48px}
-.logo img{height:44px;width:auto;transition:height .28s}
-header.scrolled .logo img{height:38px}
-.logo .lt{line-height:.95;white-space:nowrap}
-.logo .lt b{display:block;font-style:italic;font-weight:900;font-size:24px;letter-spacing:.02em}
-.logo .lt span{display:block;color:var(--gold);font-style:italic;font-weight:800;font-size:12.5px;letter-spacing:.58em;margin-top:3px}
+.logo{display:flex;align-items:center;gap:12px;flex:none;min-height:48px}
+.logo img{height:50px;width:auto;transition:height .28s}
+header.scrolled .logo img{height:42px}
+.logo .lt{line-height:1;white-space:nowrap;font-family:'Montserrat','Archivo',Arial,sans-serif}
+.logo .lt b{display:block;font-style:normal;font-weight:800;font-size:23px;letter-spacing:.07em;background:linear-gradient(92deg,#ffe9a8 0%,var(--gold2) 48%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo .lt span{display:block;color:var(--gold);font-style:normal;font-weight:700;font-size:11.5px;letter-spacing:.62em;margin-top:4px}
 nav.main{display:flex;align-items:center;gap:4px;margin-left:auto}
 nav.main>a,nav.main .dd>button{display:inline-flex;align-items:center;gap:6px;color:#f2f2f2;font-size:15px;font-weight:500;padding:10px 16px;border-radius:999px;background:none;border:0;cursor:pointer;min-height:44px;white-space:nowrap;transition:background .18s,color .18s}
 nav.main>a:hover,nav.main .dd>button:hover{color:var(--gold2);background:rgba(245,179,1,.09)}
@@ -856,10 +856,11 @@ section{position:relative}
 .products{padding:clamp(48px,5.4vw,76px) 0;background:radial-gradient(circle at 92% 0,rgba(245,179,1,.07),transparent 38%)}
 .prod-copy{display:grid;grid-template-columns:minmax(300px,.85fr) 1.15fr;gap:clamp(32px,4vw,64px);align-items:start}
 .prod-copy .dash{width:44px;height:4px;background:var(--gold);border-radius:2px;margin-bottom:18px}
-.prod-copy h2{font-size:clamp(34px,3.3vw,48px);line-height:1.04;white-space:nowrap}
-.prod-copy p{margin-top:18px;font-size:18px;line-height:1.55;color:#eee}
+.prod-copy h2{font-style:normal;font-weight:800;letter-spacing:-.02em;font-size:clamp(34px,3.3vw,48px);line-height:1.08}
+.prod-copy h2 .gold{color:var(--gold2)}
+.prod-copy p.prod-sub{margin-top:16px;font-size:19px;font-weight:600;line-height:1.5;color:#eee}
 .prod-body{padding-top:8px}
-.prod-copy p.prod-text{margin-top:14px;font-size:16px;line-height:1.7;color:#cfcfcf}
+.prod-copy p.prod-text{margin-top:16px;font-size:17px;line-height:1.75;color:#d8d8d8}
 .prod-copy .prod-body p.prod-text:first-child{margin-top:0}
 .prod-copy p.prod-text b{color:var(--gold2)}
 .factory{position:relative;margin-top:clamp(28px,3.6vw,44px);border:1px solid #333;border-radius:18px;overflow:hidden;background:#111}
@@ -1018,9 +1019,9 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
 .f-brand{grid-area:brand}.f-quick{grid-area:quick}.f-cats{grid-area:cats}.f-contact{grid-area:contact}.f-stay{grid-area:stay}
 .foot-h{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px;white-space:nowrap}
 .foot-h::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--gold);flex:none}
-.foot-logo img{height:56px;width:auto}
-.foot-logo .lt b{font-size:30px}
-.foot-logo .lt span{font-size:15px}
+.foot-logo img{height:64px;width:auto}
+.foot-logo .lt b{font-size:28px}
+.foot-logo .lt span{font-size:13.5px}
 .foot-note{margin-top:18px;color:#d8d8d8;font-size:14.5px;line-height:1.65;max-width:320px}
 .foot-note b{color:var(--gold2);font-weight:700}
 .foot-tag{margin-top:16px;color:var(--gold2);font-weight:800;letter-spacing:.26em;font-size:12px;text-transform:uppercase}
@@ -1154,7 +1155,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
 .ceo-panel::after{content:"";position:absolute;right:-70px;bottom:-52px;width:230px;height:70px;background:rgba(0,0,0,.16);transform:rotate(-24deg)}
 .ceo-top{display:flex;align-items:center;gap:18px;position:relative;z-index:1}
 .ceo-badge{flex:none;width:74px;height:74px;border-radius:18px;background:#070707;display:flex;align-items:center;justify-content:center}
-.ceo-badge img{height:52px;width:auto}
+.ceo-badge img{height:48px;width:auto}
 .ceo-panel .role{font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;opacity:.72}
 .ceo-panel h2,.ceo-panel h3{margin-top:5px;font-size:clamp(27px,2.7vw,38px);line-height:1.08}
 .ceo-panel>p{margin-top:20px;font-weight:600;line-height:1.65;font-size:16.5px;position:relative;z-index:1}
@@ -1343,17 +1344,17 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   .hbar{height:66px;gap:12px}
   header.scrolled .hbar{height:60px}
   .mobile-nav{max-height:calc(100dvh - 66px)}
-  .logo img{height:37px}
-  header.scrolled .logo img{height:34px}
-  .logo .lt b{font-size:20px}
-  .logo .lt span{font-size:10.5px;letter-spacing:.5em}
+  .logo img{height:42px}
+  header.scrolled .logo img{height:38px}
+  .logo .lt b{font-size:19px}
+  .logo .lt span{font-size:10px;letter-spacing:.58em}
   .sec-head{flex-direction:column;align-items:flex-start}
   .cat-grid{grid-template-columns:1fr 1fr;gap:13px}
   .cat-card h3{font-size:14.5px;min-height:54px;padding:9px 6px}
   .products{padding:42px 0 46px}
-  .prod-copy h2{font-size:clamp(32px,8.8vw,40px);white-space:normal}
-  .prod-copy p{margin-top:14px;font-size:16.5px}
-  .prod-copy p.prod-text{font-size:15px}
+  .prod-copy h2{font-size:clamp(32px,8.8vw,40px)}
+  .prod-copy p.prod-sub{margin-top:12px;font-size:17px}
+  .prod-copy p.prod-text{font-size:17px;line-height:1.75}
   .factory{margin-top:28px;border-radius:14px}
   .factory figcaption{position:static;max-width:none;border:0;border-top:1px solid #2a2a2a;border-radius:0;background:#101010;backdrop-filter:none;padding:14px 16px}
   .why-grid{grid-template-columns:1fr;min-height:0}
@@ -1572,7 +1573,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   </div>
   <div class="wrap hbar">
     <a class="logo" href="#home" aria-label="Hanan Sport home">
-      <img decoding="async" src="assets/logo-h.webp" alt="Hanan Sport H logo" width="512" height="252">
+      <img decoding="async" src="assets/logo-hs.webp" alt="Hanan Sport HS logo" width="270" height="220">
       <span class="lt"><b>HANAN</b><span>SPORT</span></span>
     </a>
     <nav class="main" aria-label="Main navigation">
@@ -1755,12 +1756,12 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       <div class="prod-copy">
         <div class="prod-head">
           <div class="dash"></div>
-          <h2>Our Products</h2>
-          <p>Engineered for Performance.<br>Designed for Champions.</p>
+          <h2>Crafted in <span class="gold">Sialkot</span></h2>
+          <p class="prod-sub">Custom sportswear, made for teams worldwide.</p>
         </div>
         <div class="prod-body">
-          <p class="prod-text">Every Hanan Sport product is <b>made in Sialkot, Pakistan</b> — the city known around the world as a hub of sportswear manufacturing. From fabric cutting and printing to stitching and finishing, our custom sportswear is produced in Sialkot for teams, clubs, academies and shops.</p>
-          <p class="prod-text">Share your design and we make it with your logo, name and number in any colour — then ship it worldwide, from Sialkot to your door.</p>
+          <p class="prod-text">Every Hanan Sport kit is made in <b>Sialkot, Pakistan</b> — a city known worldwide for sportswear manufacturing. Cutting, printing, stitching and finishing are done under one roof for teams, clubs, academies and shops.</p>
+          <p class="prod-text">Share your design, and we produce it with your logo, name and number in any colour — shipped worldwide, from Sialkot to your door.</p>
         </div>
       </div>
     </div>
@@ -2736,7 +2737,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
         </div>
         <div class="ceo-panel">
           <div class="ceo-top">
-            <span class="ceo-badge"><img decoding="async" src="assets/logo-h.webp" alt="Hanan Sport H logo" width="512" height="252"></span>
+            <span class="ceo-badge"><img decoding="async" src="assets/logo-hs.webp" alt="Hanan Sport HS logo" width="270" height="220"></span>
             <div>
               <p class="role">CEO &amp; Co-Founder</p>
               <h3>Muhammad Moazzam</h3>
@@ -3081,7 +3082,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <div class="wrap foot-grid">
     <div class="f-brand">
       <a class="logo foot-logo" href="#home" aria-label="Hanan Sport home">
-        <img decoding="async" src="assets/logo-h.webp" alt="Hanan Sport H logo" width="512" height="252">
+        <img decoding="async" src="assets/logo-hs.webp" alt="Hanan Sport HS logo" width="270" height="220">
         <span class="lt"><b>HANAN</b><span>SPORT</span></span>
       </a>
       <p class="foot-note"><b>Hanan Sport</b> is a premium sportswear manufacturer &amp; exporter making high-performance custom kits for teams, athletes and champions.</p>
