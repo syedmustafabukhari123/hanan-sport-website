@@ -1,6 +1,4 @@
-# Hanan Sport robots.txt — prepared before domain launch.
-# AT LAUNCH: replace syedmustafabukhari123.github.io/hanan-sport-website with the real domain and serve this
-# file from the domain root as /robots.txt (same for sitemap.xml).
+# Hanan Sport robots.txt — https://hanansport.com
 
 User-agent: *
 Allow: /

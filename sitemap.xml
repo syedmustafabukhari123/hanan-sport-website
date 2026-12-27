@@ -1,10 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Hanan Sport sitemap — prepared before domain launch.
-     AT LAUNCH: replace every https://hanansport.com below with the real
-     domain (e.g. https://hanansport.com). If views become real paths at launch
-     (e.g. /category/soccer-kits/), convert the #hash routes to those paths,
-     move this file to the domain root as /sitemap.xml, then submit in
-     Google Search Console + Bing Webmaster Tools and request indexing. -->
+<!-- Hanan Sport sitemap — https://hanansport.com (hash routes; submit in Google Search Console + Bing Webmaster Tools). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://hanansport.com</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://hanansport.com/assets/og-image.jpg</image:loc><image:title>Hanan Sport — Custom Sportswear Manufacturer &amp; Exporter, Sialkot</image:title></image:image></url>
