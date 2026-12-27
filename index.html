@@ -1605,6 +1605,65 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   .page-head h1,.page-head h2{overflow-wrap:break-word}
   .detail-info h1,.detail-info h2{overflow-wrap:break-word}
 }
+
+/* ---------- LAPTOP FOOTER + HEADER SEARCH (1121px and up) ----------
+   The old five-column footer put Stay Updated + Follow Us in one tall
+   column (~540px) beside ~270px brand/quick columns, leaving a huge
+   empty black area under them, and the bottom bar carried 96px of
+   empty padding. On laptop/desktop the footer is now four balanced,
+   top-aligned columns (brand / quick links / categories / contact,
+   bottoms aligned) with Stay Updated + Follow Us as one horizontal
+   band underneath, then a compact payment row and bottom bar.
+   Tablet and mobile layouts below 1121px are untouched. */
+@media (min-width:1121px){
+  /* header search: never shrinks, placeholder always fully visible */
+  .hright{flex:none}
+  nav.main{flex:none}
+  .hbar .search{flex:none;width:252px}
+  .hbar .search input{flex:1 1 auto}
+  /* footer columns */
+  .foot-grid{grid-template-columns:1.12fr .6fr 1.52fr 1.06fr;grid-template-areas:"brand quick cats contact" "stay stay stay stay";gap:30px clamp(28px,3vw,44px);padding-top:44px;padding-bottom:34px;align-items:stretch}
+  .f-brand,.f-quick,.f-cats,.f-contact{display:flex;flex-direction:column;min-width:0}
+  .foot-grid .foot-h{margin-bottom:18px}
+  .foot-logo img{height:58px}
+  .foot-note{margin-top:16px}
+  .f-brand .foot-chips{margin-top:auto;padding-top:18px}
+  .f-quick .foot-links{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+  .f-quick .foot-links a{min-height:44px;font-size:15px}
+  .f-cats{position:relative}
+  .foot-cats{flex:1;align-content:space-between;gap:0 20px}
+  .foot-cats a{min-height:42px}
+  .foot-viewall{position:absolute;top:-8px;right:0;margin:0;min-height:36px;font-size:13.5px}
+  .f-rows{gap:2px}
+  .f-row{min-height:50px;padding:5px 8px}
+  .f-row .val{font-size:14.5px}
+  .f-ceo{margin-top:auto;padding-top:14px}
+  /* stay updated + follow us band */
+  .f-stay{border-top:1px solid rgba(245,179,1,.22);padding-top:30px;display:grid;grid-template-columns:minmax(230px,.85fr) minmax(300px,1.15fr) minmax(270px,1fr);grid-template-rows:32px minmax(88px,1fr) auto;grid-template-areas:"stayh form followh" "stayp form follow" "stayp alt follow";column-gap:clamp(28px,3vw,44px);align-items:start}
+  .f-stay>.foot-h:first-child{grid-area:stayh;margin-bottom:0}
+  .news p{grid-area:stayp;margin:0;max-width:340px}
+  .news-form{grid-area:form;gap:10px}
+  .news-form input,.news-form button{min-height:50px}
+  .news .news-alt{grid-area:alt;margin-top:4px}
+  .news .news-msg{grid-column:2;margin-top:2px}
+  .f-stay>.foot-h:nth-of-type(2){grid-area:followh;margin:0!important}
+  .follow-rows{grid-area:follow;margin:0;padding:0;border-top:0}
+  .follow-rows a{min-height:46px}
+  /* payment row + bottom bar: aligned, no dead space */
+  .foot-pay-in{padding-top:22px;padding-bottom:24px;align-items:center}
+  .foot-pay-copy .foot-h{margin-bottom:7px}
+  .pay-badges{flex-wrap:nowrap}
+  .foot-bar-in{padding-top:14px;padding-bottom:20px;gap:6px 22px}
+  .foot-legal a{min-height:40px;padding:0 7px}
+  .foot-top{min-height:40px}
+  .foot-slash{bottom:-84px;opacity:.55}
+}
+@media (min-width:1121px) and (max-width:1340px){
+  .hbar .search{width:216px}
+}
+@media (min-width:1121px) and (max-width:1220px){
+  .hbar .search{width:200px}
+}
 </style>
 </head>
 <body>
