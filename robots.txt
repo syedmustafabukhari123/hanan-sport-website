@@ -61,4 +61,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://syedmustafabukhari123.github.io/hanan-sport-website/sitemap.xml
+Sitemap: https://hanansport.com/sitemap.xml
