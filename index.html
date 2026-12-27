@@ -795,17 +795,8 @@ nav.main + .hright{margin-left:16px}
 .search-sug button .no{font-style:italic;font-weight:900;font-size:12px;color:var(--gold);min-width:20px}
 .search-sug .sug-empty{padding:12px 13px;color:#cfcfcf;font-size:14px;line-height:1.5}
 .search-sug .sug-empty b{color:var(--gold2)}
-.icon-wrap{position:relative}
 .icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:none;border:0;color:#fff;cursor:pointer;transition:background .16s,color .16s}
 .icon-btn:hover,.icon-btn[aria-expanded="true"]{color:var(--gold2);background:rgba(245,179,1,.1)}
-.pop{position:absolute;top:calc(100% + 12px);right:0;width:292px;max-width:calc(100vw - 32px);background:#101010;border:1px solid var(--line-gold);border-radius:18px;padding:20px;box-shadow:0 26px 52px rgba(0,0,0,.68);opacity:0;visibility:hidden;transform:translateY(7px);pointer-events:none;transition:opacity .2s,transform .2s,visibility .2s;z-index:5}
-.pop::before{content:"";position:absolute;top:-13px;left:0;right:0;height:13px}
-.icon-wrap.open .pop{opacity:1;visibility:visible;transform:none;pointer-events:auto}
-.pop h3{font-size:17px;font-weight:800}
-.pop p{margin-top:8px;color:#d8d8d8;font-size:14px;line-height:1.6}
-.pop .btn{width:100%;margin-top:16px;min-height:48px}
-.pop .pop-link{display:inline-flex;align-items:center;min-height:44px;color:var(--gold2);font-weight:700;font-size:14.5px;margin-top:6px}
-.pop .pop-link:hover{text-decoration:underline}
 .search-toggle{display:none}
 .burger{display:none}
 #burger .ic-close{display:none}
@@ -1363,7 +1354,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
 @media (max-width:900px){
   nav.main{display:none}
   .topbar{display:none}
-  .icon-wrap{display:none}
   .burger{display:inline-flex}
   .hright,nav.main + .hright{margin-left:auto;gap:4px}
   #categories,#products,#why{scroll-margin-top:84px}
@@ -1671,16 +1661,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       <button class="icon-btn search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="searchRow">
         <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
       </button>
-      <div class="icon-wrap">
-        <button class="icon-btn" type="button" aria-label="Account and ordering" aria-haspopup="true" aria-expanded="false" aria-controls="accountPop">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg>
-        </button>
-        <div class="pop" id="accountPop">
-          <h3>Order with Hanan Sport</h3>
-          <p>Custom orders start with a message — share your design, colours and quantity, and we reply with the next steps.</p>
-          <a class="btn" href="https://wa.me/923135399253?text=Hello%20Hanan%20Sport%2C%20I%20want%20to%20place%20a%20custom%20sportswear%20order." target="_blank" rel="noopener">Message on WhatsApp <span class="arr">→</span></a>
-        </div>
-      </div>
       <button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
         <svg class="ic-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg class="ic-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
@@ -3348,7 +3328,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       burger=document.getElementById('burger'), mnav=document.getElementById('mobileNav'),
       searchToggle=document.getElementById('searchToggle'), searchRow=document.getElementById('searchRow'),
       dds=Array.prototype.slice.call(document.querySelectorAll('.dd')),
-      pops=Array.prototype.slice.call(document.querySelectorAll('.icon-wrap')),
       hoverFine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
 
   function onScroll(){header.classList.toggle('scrolled',window.scrollY>8);}
@@ -3359,13 +3338,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       if(dd===except){return;}
       dd.classList.remove('open');dd.dataset.hover='';
       dd.querySelector('button').setAttribute('aria-expanded','false');
-    });
-  }
-  function closePops(except){
-    pops.forEach(function(w){
-      if(w===except){return;}
-      w.classList.remove('open');
-      w.querySelector('button').setAttribute('aria-expanded','false');
     });
   }
   function closeMobile(){
@@ -3380,14 +3352,14 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
     searchToggle.setAttribute('aria-expanded','false');
     searchToggle.setAttribute('aria-label','Open search');
   }
-  function closeAllHeader(){closeDropdowns();closePops();closeMobile();closeSearchRow();}
+  function closeAllHeader(){closeDropdowns();closeMobile();closeSearchRow();}
 
   // Dropdowns: hover opens on fine pointers, click toggles, keyboard focus opens
   dds.forEach(function(dd){
     var btn=dd.querySelector('button'), leaveTimer=null;
     function open(){
       if(leaveTimer){clearTimeout(leaveTimer);leaveTimer=null;}
-      closeDropdowns(dd);closePops();
+      closeDropdowns(dd);
       dd.classList.add('open');btn.setAttribute('aria-expanded','true');
     }
     function close(){
@@ -3418,25 +3390,14 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
     });
   });
 
-  // Account popover (honest ordering info, no dead buttons)
-  pops.forEach(function(w){
-    var btn=w.querySelector('button');
-    btn.addEventListener('click',function(e){
-      e.stopPropagation();
-      var was=w.classList.contains('open');
-      closePops();closeDropdowns();
-      if(!was){w.classList.add('open');btn.setAttribute('aria-expanded','true');}
-    });
-    w.addEventListener('click',function(e){e.stopPropagation();});
-  });
   document.addEventListener('click',function(e){
-    if(!header.contains(e.target)){closeDropdowns();closePops();}
+    if(!header.contains(e.target)){closeDropdowns();}
   });
 
   // Mobile menu panel + accordions
   burger.addEventListener('click',function(){
     var open=!mnav.classList.contains('open');
-    closeSearchRow();closeDropdowns();closePops();
+    closeSearchRow();closeDropdowns();
     mnav.classList.toggle('open',open);
     burger.setAttribute('aria-expanded',String(open));
     burger.setAttribute('aria-label',open?'Close menu':'Open menu');
@@ -3456,7 +3417,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   // Search toggle (tablet + mobile) opens the full-width search row
   searchToggle.addEventListener('click',function(){
     var open=!searchRow.classList.contains('open');
-    closeMobile();closeDropdowns();closePops();
+    closeMobile();closeDropdowns();
     searchRow.classList.toggle('open',open);
     searchToggle.setAttribute('aria-expanded',String(open));
     searchToggle.setAttribute('aria-label',open?'Close search':'Open search');
