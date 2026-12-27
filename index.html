@@ -903,7 +903,7 @@ section{position:relative}
 .factory figcaption>span{display:block;margin-top:3px;font-size:13.5px;line-height:1.5;color:#ddd}
 /* category designs views (Sports Jerseys, Tracksuits, Hoodies, Sports Gloves, Accessories, Basketball Uniforms, American Football Kits, Baseball Uniforms, Softball Uniforms, Soccer Kits, Gym Wear, Caps) */
 .cat-count{margin:2px auto 14px;background:rgba(245,179,1,.12);border:1px solid var(--line-gold);color:var(--gold2);font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1;padding:5px 10px;border-radius:999px;white-space:nowrap}
-.design-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:clamp(24px,3vw,36px)}
+.design-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:clamp(24px,3vw,36px)}
 @media (max-width:1024px){.design-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
 .design-card{background:linear-gradient(180deg,#1a1a1a,#0c0c0c);border:1px solid #333;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
 .design-card:hover{transform:translateY(-4px);border-color:var(--line-gold);box-shadow:0 18px 36px rgba(0,0,0,.45)}
@@ -933,8 +933,7 @@ section{position:relative}
 }
 
 /* designs list header polish + clickable cards -> design detail */
-.list-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
-.list-top .back-link{margin-bottom:0}
+.list-top{display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:22px}
 .design-count{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-gold);border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--gold2);background:rgba(245,179,1,.07)}
 .tap-hint{margin-top:14px;color:var(--dim);font-size:14px;font-weight:600}
 .tap-hint b{color:var(--gold2)}
@@ -945,17 +944,6 @@ section{position:relative}
 .design-card .im:focus-visible,.design-top h3:focus-visible{outline:2px solid var(--gold2);outline-offset:-2px}
 .design-top h3{cursor:pointer}
 .design-top h3:hover{color:var(--gold2)}
-/* laptop/desktop: all 6 designs in one row, compact but readable cards */
-@media (min-width:1025px){
-  .design-card{border-radius:12px}
-  .design-info{padding:11px 11px 12px}
-  .design-top{flex-direction:column;align-items:flex-start;gap:2px}
-  .design-top h3{font-size:14px;line-height:1.25}
-  .design-top .sku{font-size:11px}
-  .design-info p{margin-top:5px;margin-bottom:11px;font-size:12px;line-height:1.45}
-  .design-info .btn{min-height:44px;padding:9px 8px;font-size:12.5px;line-height:1.25;text-align:center}
-  .view-chip{right:8px;bottom:8px;padding:6px 9px;font-size:11px}
-}
 
 /* ---------- DESIGN DETAIL VIEW ---------- */
 #designView{padding-bottom:clamp(96px,9vw,128px)}
@@ -1908,8 +1896,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- SPORTS JERSEYS DESIGNS VIEW -->
   <section class="page" id="jerseysView" hidden aria-label="Sports Jerseys designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Sports Jerseys</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Sports <span class="gold">Jerseys</span></h2>
@@ -1971,7 +1957,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Sports Jerseys — <span class="gold">Helpful Guides</span></h3><p>Before you order custom sports jerseys for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-logo-name-number">Custom Logo, Name &amp; Number Guide <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -1981,8 +1966,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- TRACKSUITS DESIGNS VIEW -->
   <section class="page" id="tracksuitsView" hidden aria-label="Tracksuit designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Tracksuits</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Track<span class="gold">suits</span></h2>
@@ -2044,7 +2027,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Tracksuits — <span class="gold">Helpful Guides</span></h3><p>Before you order custom tracksuit sets for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-fabric-printing">Fabric &amp; Printing Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2053,8 +2035,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- HOODIES DESIGNS VIEW -->
   <section class="page" id="hoodiesView" hidden aria-label="Hoodie designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Hoodies</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Hoo<span class="gold">dies</span></h2>
@@ -2116,7 +2096,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Hoodies — <span class="gold">Helpful Guides</span></h3><p>Before you order custom pullover hoodies for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-logo-name-number">Custom Logo, Name &amp; Number Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-fabric-printing">Fabric &amp; Printing Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2125,8 +2104,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- SPORTS GLOVES DESIGNS VIEW -->
   <section class="page" id="glovesView" hidden aria-label="Sports gloves designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Sports Gloves</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Sports <span class="gold">Gloves</span></h2>
@@ -2188,7 +2165,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Sports Gloves — <span class="gold">Helpful Guides</span></h3><p>Before you order custom sports gloves for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-shipping-delivery">Worldwide Shipping &amp; Delivery Guide <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2197,8 +2173,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- ACCESSORIES VIEW -->
   <section class="page" id="accessoriesView" hidden aria-label="Accessories designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Accessories</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title><span class="gold">Accessories</span></h2>
@@ -2260,7 +2234,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Accessories — <span class="gold">Helpful Guides</span></h3><p>Before you order custom sportswear accessories for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-minimum-team-orders">Minimum Order &amp; Team Orders <span class="arr" aria-hidden="true">→</span></a><a href="#guide-shipping-delivery">Worldwide Shipping &amp; Delivery Guide <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2269,8 +2242,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- BASKETBALL UNIFORMS DESIGNS VIEW -->
   <section class="page" id="basketballView" hidden aria-label="Basketball Uniform designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Basketball Uniforms</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Basketball <span class="gold">Uniforms</span></h2>
@@ -2332,7 +2303,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Basketball Uniforms — <span class="gold">Helpful Guides</span></h3><p>Before you order custom basketball uniforms for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-minimum-team-orders">Minimum Order &amp; Team Orders <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2341,8 +2311,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- AMERICAN FOOTBALL KITS DESIGNS VIEW -->
   <section class="page" id="americanFootballView" hidden aria-label="American Football Kit designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">American Football Kits</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>American Football <span class="gold">Kits</span></h2>
@@ -2404,7 +2372,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering American Football Kits — <span class="gold">Helpful Guides</span></h3><p>Before you order custom American football kits for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-shipping-delivery">Worldwide Shipping &amp; Delivery Guide <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2413,8 +2380,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- BASEBALL UNIFORMS DESIGNS VIEW -->
   <section class="page" id="baseballView" hidden aria-label="Baseball Uniform designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Baseball Uniforms</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Baseball <span class="gold">Uniforms</span></h2>
@@ -2476,7 +2441,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Baseball Uniforms — <span class="gold">Helpful Guides</span></h3><p>Before you order custom baseball uniforms for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-logo-name-number">Custom Logo, Name &amp; Number Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2485,8 +2449,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- SOFTBALL UNIFORMS DESIGNS VIEW -->
   <section class="page" id="softballView" hidden aria-label="Softball Uniform designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Softball Uniforms</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Softball <span class="gold">Uniforms</span></h2>
@@ -2548,7 +2510,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Softball Uniforms — <span class="gold">Helpful Guides</span></h3><p>Before you order custom softball uniforms for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-logo-name-number">Custom Logo, Name &amp; Number Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2557,8 +2518,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- SOCCER KITS DESIGNS VIEW -->
   <section class="page" id="soccerView" hidden aria-label="Soccer Kit designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Soccer Kits</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Soccer <span class="gold">Kits</span></h2>
@@ -2620,7 +2579,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Soccer Kits — <span class="gold">Helpful Guides</span></h3><p>Before you order custom soccer kits for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-fabric-printing">Fabric &amp; Printing Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2630,8 +2588,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- GYM WEAR DESIGNS VIEW -->
   <section class="page" id="gymView" hidden aria-label="Gym Wear designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Gym Wear</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title>Gym <span class="gold">Wear</span></h2>
@@ -2693,7 +2649,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Gym Wear — <span class="gold">Helpful Guides</span></h3><p>Before you order custom gym wear for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-fabric-printing">Fabric &amp; Printing Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-size-guide">Size Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -2702,8 +2657,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
   <!-- CAPS DESIGNS VIEW -->
   <section class="page" id="capsView" hidden aria-label="Cap designs">
     <div class="wrap">
-      <nav class="crumb crumb-tight" aria-label="Breadcrumb"><a href="#home">Home</a><span class="sep" aria-hidden="true">/</span><a href="#categories">Categories</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Caps</span></nav>
-      <a class="back-link" href="#categories">← Back to Categories</a>
       <div class="page-head">
         <div class="dash"></div>
         <h2 data-page-title><span class="gold">Caps</span></h2>
@@ -2765,7 +2718,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       </div>
       <div class="cat-guides"><h3>Ordering Caps — <span class="gold">Helpful Guides</span></h3><p>Before you order custom caps for your team, club or shop, these guides cover the details:</p><div class="guide-rel-links"><a href="#guide-logo-name-number">Custom Logo, Name &amp; Number Guide <span class="arr" aria-hidden="true">→</span></a><a href="#guide-how-to-order">How to Order Custom Sportswear <span class="arr" aria-hidden="true">→</span></a><a href="#guide-minimum-team-orders">Minimum Order &amp; Team Orders <span class="arr" aria-hidden="true">→</span></a></div></div>
       <div class="design-back">
-        <a class="btn btn-outline" href="#categories">← Back to Categories</a>
         <a class="btn btn-outline" href="#home">Back to Home</a>
       </div>
     </div>
@@ -3831,11 +3783,10 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       });
     });
     catalog[hash]={title:title,designs:designs};
-    // Polish the designs-list header: back link + design count, tap hint
-    var back=view.querySelector('.back-link'), top=document.createElement('div');
+    // Designs-list header: design count chip above the heading, tap hint
+    var head=view.querySelector('.page-head'), top=document.createElement('div');
     top.className='list-top';
-    back.parentNode.insertBefore(top,back);
-    top.appendChild(back);
+    head.parentNode.insertBefore(top,head);
     var count=document.createElement('span');
     count.className='design-count';count.textContent=designs.length+' Designs';
     top.appendChild(count);
