@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#050505">
 <meta name="geo.region" content="PK-PB">
-<meta name="geo.placename" content="Sialkot, Punjab, Pakistan">
+<meta name="geo.placename" content="Jodhay Wali, Sialkot, Punjab, Pakistan">
 <meta name="geo.position" content="32.51922;74.55405">
 <meta name="ICBM" content="32.51922, 74.55405">
 <meta name="application-name" content="Hanan Sport">
@@ -64,6 +64,7 @@
       "image": "assets/og-image.jpg",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Jodhay Wali",
         "addressLocality": "Sialkot",
         "addressRegion": "Punjab",
         "addressCountry": "PK"
@@ -1130,8 +1131,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
 .pay-mc .mc-circles span{width:21px;height:21px;border-radius:50%}
 .pay-mc .mc-circles span:first-child{background:#eb001b}
 .pay-mc .mc-circles span:last-child{background:#f79e1b;margin-left:-9px;mix-blend-mode:multiply}
-.pay-paypal{font-style:italic;font-weight:900;font-size:16.5px;letter-spacing:-.02em;line-height:1}
-.pay-paypal .pp1{color:#003087}.pay-paypal .pp2{color:#009cde}
 .pay-wu{flex-direction:column;gap:3px;background:#ffdd00;border-color:#ffdd00;color:#000;font-weight:900;font-size:11.5px;letter-spacing:.05em;line-height:1;text-transform:uppercase;padding:0 13px}
 .pay-wu small{font-size:8.5px;font-weight:800;letter-spacing:.34em}
 .pay-bank{display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:12.5px;color:#1c1c1c;letter-spacing:.01em}
@@ -1262,6 +1261,14 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
 .field input::placeholder,.field textarea::placeholder{color:#b3b3b3}
 .form-panel .btn{margin-top:24px;width:100%;min-height:52px}
 .form-note{margin-top:12px;text-align:center;color:#bdbdbd;font-size:13px}
+.map-block{margin-top:clamp(28px,3.6vw,44px);border:1px solid var(--line-gold);border-radius:18px;padding:clamp(22px,3vw,34px);background:linear-gradient(180deg,#161616,#0b0b0b)}
+.map-head{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+.map-head .cl{display:block;color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.map-head h3{font-size:clamp(24px,2.4vw,32px)}
+.map-head p{margin-top:8px;color:#d8d8d8;font-size:15px;line-height:1.6}
+.map-frame{margin-top:20px;border-radius:14px;overflow:hidden;border:1px solid #333;background:#111}
+.map-frame iframe{display:block;width:100%;height:clamp(300px,42vw,440px);border:0}
+@media (max-width:640px){.map-head .btn{width:100%;justify-content:center}}
 
 /* ---------- MESSAGE DOCK ---------- */
 .msg-dock{position:fixed;right:24px;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:14px;pointer-events:none;transition:transform .3s ease,opacity .3s ease,visibility 0s}
@@ -2796,7 +2803,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
           <a class="btn btn-outline" href="#categories">Explore Categories <span class="arr">→</span></a>
         </div>
         <ul class="ab-proof">
-          <li><span class="ck">✓</span> Sialkot, Punjab, Pakistan</li>
+          <li><span class="ck">✓</span> Jodhay Wali, Sialkot, Punjab, Pakistan</li>
           <li><span class="ck">✓</span> Custom logo, name &amp; number</li>
           <li><span class="ck">✓</span> Worldwide shipping</li>
         </ul>
@@ -2817,7 +2824,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
           <blockquote class="ab-pull">Share your design — <span>any colour, any design.</span></blockquote>
           <p>And wherever your team plays, we ship worldwide, so your kit arrives ready for the season. That is the Hanan promise behind our tagline: <b>Play. Perform. Achieve.</b></p>
           <dl class="ab-facts">
-            <div><dt>Based in</dt><dd>Sialkot, Punjab, Pakistan</dd></div>
+            <div><dt>Based in</dt><dd>Jodhay Wali, Sialkot, Punjab, Pakistan</dd></div>
             <div><dt>We make</dt><dd>Custom sportswear — logo, name &amp; number</dd></div>
             <div><dt>We ship</dt><dd>Worldwide, for teams, clubs &amp; academies</dd></div>
           </dl>
@@ -2937,7 +2944,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
           <div class="info-card">
             <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
             <div><span class="cl">Location</span>
-            <span class="val">Sialkot, Punjab, Pakistan</span>
+            <span class="val">Jodhay Wali, Sialkot, Punjab, Pakistan</span>
             <small>Worldwide shipping for export orders.</small></div>
           </div>
           <div class="info-card">
@@ -2972,6 +2979,19 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
           <button class="btn" type="submit">Send via WhatsApp <span class="arr">→</span></button>
           <p class="form-note" id="cfNote">Opens WhatsApp to 0313 5399253 — nothing is sent until you press send there.</p>
         </form>
+      </div>
+      <div class="map-block">
+        <div class="map-head">
+          <div>
+            <span class="cl">Our Location</span>
+            <h3>Jodhay Wali, <span class="gold">Sialkot</span></h3>
+            <p>Jodhay Wali, Sialkot, Punjab, Pakistan — worldwide shipping for export orders.</p>
+          </div>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Jodhay+Wali%2C+Sialkot%2C+Punjab%2C+Pakistan" target="_blank" rel="noopener">Open in Google Maps <span class="arr">→</span></a>
+        </div>
+        <div class="map-frame">
+          <iframe title="Map — Hanan Sport, Jodhay Wali, Sialkot, Punjab, Pakistan" src="https://www.google.com/maps?q=Jodhay+Wali%2C+Sialkot%2C+Punjab%2C+Pakistan&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
       </div>
     </div>
   </section>
@@ -3244,7 +3264,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
         <a class="f-row" href="tel:+923135399253"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><span><span class="cl">Phone</span><span class="val">0313 5399253</span><small>Tap to call</small></span></a>
         <a class="f-row" href="https://wa.me/923135399253?text=Hello%20Hanan%20Sport%2C%20I%20want%20to%20inquire%20about%20custom%20sportswear." target="_blank" rel="noopener"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></span><span><span class="cl">WhatsApp</span><span class="val">0313 5399253</span><small>Chat for orders &amp; quotes</small></span></a>
         <a class="f-row" href="mailto:hsport820@gmail.com"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><span><span class="cl">Email</span><span class="val">hsport820@gmail.com</span><small>Send your design files</small></span></a>
-        <div class="f-row"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></span><span><span class="cl">Location</span><span class="val">Sialkot, Punjab, Pakistan</span><small>Worldwide shipping for export orders</small></span></div>
+        <div class="f-row"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></span><span><span class="cl">Location</span><span class="val">Jodhay Wali, Sialkot, Punjab, Pakistan</span><small>Worldwide shipping for export orders</small></span></div>
       </address>
       <p class="f-ceo"><b>Muhammad Moazzam</b><span>CEO &amp; Co-Founder, Hanan Sport</span></p>
     </div>
@@ -3277,7 +3297,6 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
       <ul class="pay-badges" aria-label="Accepted payment methods">
         <li class="pay-badge" aria-label="Visa"><span class="pay-visa" aria-hidden="true">VIS<i>A</i></span></li>
         <li class="pay-badge" aria-label="Mastercard"><span class="pay-mc" aria-hidden="true"><span class="mc-circles"><span></span><span></span></span>Mastercard</span></li>
-        <li class="pay-badge" aria-label="PayPal"><span class="pay-paypal" aria-hidden="true"><span class="pp1">Pay</span><span class="pp2">Pal</span></span></li>
         <li class="pay-badge pay-wu" aria-label="Western Union"><span aria-hidden="true">Western</span><small aria-hidden="true">Union</small></li>
         <li class="pay-badge" aria-label="Bank Transfer"><span class="pay-bank" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 10v7M9.7 10v7M14.3 10v7M19 10v7"/><path d="M3.5 20h17M4 17h16"/></svg>Bank Transfer</span></li>
       </ul>
@@ -3303,7 +3322,7 @@ a.f-row:hover{background:rgba(245,179,1,.07)}
     <a class="primary" href="https://wa.me/923135399253?text=Hello%20Hanan%20Sport%2C%20I%20want%20to%20inquire%20about%20custom%20sportswear." target="_blank" rel="noopener"><span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></span><span class="mp-txt">WhatsApp<small>0313 5399253</small></span><span class="mp-arr" aria-hidden="true">→</span></a>
     <a href="https://www.instagram.com/hsport820" target="_blank" rel="noopener"><span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span><span class="mp-txt">Instagram DM<small>@hsport820</small></span><span class="mp-arr" aria-hidden="true">→</span></a>
     <a href="https://www.tiktok.com/@hanan.sport5" target="_blank" rel="noopener"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.5-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.7-1.2 2.7-3V3h3.1Z"/></svg></span><span class="mp-txt">TikTok<small>@hanan.sport5</small></span><span class="mp-arr" aria-hidden="true">→</span></a>
-    <a href="mailto:hsport820@gmail.com"><span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><span class="mp-txt">Email<small>hsport820@gmail.com</small></span><span class="mp-arr" aria-hidden="true">→</span></a>
+    <a href="https://m.me/61584159808762" target="_blank" rel="noopener" aria-label="Message Hanan Sport on Facebook Messenger"><span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg></span><span class="mp-txt">Facebook Messenger<small>Hanan Sport</small></span><span class="mp-arr" aria-hidden="true">→</span></a>
   </div>
   <button class="msg-btn" id="msgBtn" type="button" aria-expanded="false" aria-controls="msgPanel" aria-label="Message Hanan Sport">
     <span class="msg-ic" aria-hidden="true">
